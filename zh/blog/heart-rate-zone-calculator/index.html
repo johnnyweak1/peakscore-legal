@@ -1,0 +1,205 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="Astro v7.4.11"><title>最大心率计算器：心率区间计算与年龄对照表 | Peak Score</title><meta name="description" content="免费心率区间计算器：按年龄计算你的最大心率，查看区间 2 和全部 5 个心率区间，还支持使用静息心率的 Karvonen 储备心率法，结果更接近 Apple Watch。"><link rel="canonical" href="https://www.peak-score.com/zh/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="en" href="https://www.peak-score.com/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="cs" href="https://www.peak-score.com/cs/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="da" href="https://www.peak-score.com/da/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="de" href="https://www.peak-score.com/de/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="el" href="https://www.peak-score.com/el/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="es" href="https://www.peak-score.com/es/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="fi" href="https://www.peak-score.com/fi/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="fr" href="https://www.peak-score.com/fr/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="it" href="https://www.peak-score.com/it/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="lt" href="https://www.peak-score.com/lt/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="nl" href="https://www.peak-score.com/nl/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="no" href="https://www.peak-score.com/no/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="pl" href="https://www.peak-score.com/pl/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="pt" href="https://www.peak-score.com/pt/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="sv" href="https://www.peak-score.com/sv/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="tr" href="https://www.peak-score.com/tr/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="ja" href="https://www.peak-score.com/ja/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="ko" href="https://www.peak-score.com/ko/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="zh" href="https://www.peak-score.com/zh/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="zh-TW" href="https://www.peak-score.com/zh-tw/blog/heart-rate-zone-calculator/"><link rel="alternate" hreflang="x-default" href="https://www.peak-score.com/blog/heart-rate-zone-calculator/"><meta name="theme-color" content="#08090E"><meta property="og:type" content="article"><meta property="og:url" content="https://www.peak-score.com/zh/blog/heart-rate-zone-calculator/"><meta property="og:site_name" content="Peak Score"><meta property="og:locale" content="zh_CN"><meta property="og:locale:alternate" content="en_US"><meta property="og:locale:alternate" content="cs_CZ"><meta property="og:locale:alternate" content="da_DK"><meta property="og:locale:alternate" content="de_DE"><meta property="og:locale:alternate" content="el_GR"><meta property="og:locale:alternate" content="es_ES"><meta property="og:locale:alternate" content="fi_FI"><meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="it_IT"><meta property="og:locale:alternate" content="lt_LT"><meta property="og:locale:alternate" content="nl_NL"><meta property="og:locale:alternate" content="nb_NO"><meta property="og:locale:alternate" content="pl_PL"><meta property="og:locale:alternate" content="pt_PT"><meta property="og:locale:alternate" content="sv_SE"><meta property="og:locale:alternate" content="tr_TR"><meta property="og:locale:alternate" content="ja_JP"><meta property="og:locale:alternate" content="ko_KR"><meta property="og:locale:alternate" content="zh_TW"><meta property="og:title" content="最大心率计算器：心率区间计算与年龄对照表 | Peak Score"><meta property="og:description" content="免费心率区间计算器：按年龄计算你的最大心率，查看区间 2 和全部 5 个心率区间，还支持使用静息心率的 Karvonen 储备心率法，结果更接近 Apple Watch。"><meta property="og:image" content="https://www.peak-score.com/assets/images/og-image.png"><link rel="icon" type="image/png" href="/favicon.png"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"最大心率计算器：心率区间计算与年龄对照表","description":"免费心率区间计算器：按年龄计算你的最大心率，查看区间 2 和全部 5 个心率区间，还支持使用静息心率的 Karvonen 储备心率法，结果更接近 Apple Watch。","image":"https://www.peak-score.com/assets/images/og-image.png","datePublished":"2026-11-23T00:00:00.000Z","dateModified":"2026-11-23T00:00:00.000Z","inLanguage":"zh","mainEntityOfPage":"https://www.peak-score.com/zh/blog/heart-rate-zone-calculator/","author":{"@type":"Organization","name":"Peak Score","url":"https://www.peak-score.com"},"publisher":{"@type":"Organization","name":"Peak Score","logo":{"@type":"ImageObject","url":"https://www.peak-score.com/assets/images/logo.webp"}}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Peak Score","item":"https://www.peak-score.com/zh/"},{"@type":"ListItem","position":2,"name":"博客","item":"https://www.peak-score.com/zh/blog/"},{"@type":"ListItem","position":3,"name":"最大心率计算器：心率区间计算与年龄对照表","item":"https://www.peak-score.com/zh/blog/heart-rate-zone-calculator/"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"“220 减年龄”的公式准确吗？","acceptedAnswer":{"@type":"Answer","text":"它只是一个粗略的参考。对年轻成年人，它往往高估最大心率；大约 40 岁以后则会低估。Tanaka 公式（208 减 0.7 × 年龄）更符合大样本人群，但任何公式对个人都可能相差 10 次/分甚至更多。实测的最大心率总是更准确。"}},{"@type":"Question","name":"我这个年龄的区间 2 是多少心率？","acceptedAnswer":{"@type":"Answer","text":"区间 2 大约是最大心率的 60% 到 70%。30 岁时约为 112 到 130 次/分，50 岁时约为 104 到 120 次/分。如果选择 Karvonen 方法并填入静息心率，区间 2 通常会略高一些，更适合有训练基础的人。"}},{"@type":"Question","name":"为什么 Apple Watch 显示的心率区间不同？","acceptedAnswer":{"@type":"Answer","text":"Apple Watch 会同时使用“健康” App 中的最大心率和静息心率，并自动更新。只用年龄计算的工具得到的区间会更低。在计算器中选择 Karvonen 并填入静息心率，结果会更接近手表显示的数值。"}},{"@type":"Question","name":"超过最大心率危险吗？","acceptedAnswer":{"@type":"Answer","text":"估算的最大心率并不是绝对上限。如果手表显示了更高的数值，很可能是公式低估了你真实的最大心率。如果高心率伴随胸痛、头晕、气短或心跳不规律，请停止运动并咨询医生。"}},{"@type":"Question","name":"女性的心率区间不同吗？","acceptedAnswer":{"@type":"Answer","text":"区间本身是相同的百分比。在一项针对 5,400 多名 35 岁及以上女性的研究中，最大心率用“206 减 0.88 × 年龄”预测得最好，结果低于“220 减年龄”。你可以在计算器中选择这个公式。"}}]}]</script><link rel="stylesheet" href="/_astro/Footer.d3_BV4ii.css"><style>.faq__list[data-astro-cid-bppbuphv]{border:1px solid var(--color-border);background:color-mix(in srgb, var(--color-bg-deep) 35%, transparent);border-radius:1.25em;flex-direction:column;display:flex;overflow:hidden}.faq__item[data-astro-cid-bppbuphv]{border-top:1px solid var(--color-border)}.faq__item[data-astro-cid-bppbuphv]:first-child{border-top:none}.faq__item[data-astro-cid-bppbuphv][open]{background:color-mix(in srgb, var(--color-primary) 7%, transparent);box-shadow:inset 2px 0 0 var(--color-accent)}.faq__q[data-astro-cid-bppbuphv]{color:var(--color-text-primary);cursor:pointer;align-items:center;gap:1em;padding:1.15em 1.35em;font-size:1.0625em;font-weight:600;line-height:1.4;list-style:none;display:flex}.faq__label[data-astro-cid-bppbuphv]{flex:1}.faq__q[data-astro-cid-bppbuphv]::-webkit-details-marker{display:none}.faq__q[data-astro-cid-bppbuphv]::marker{content:"";display:none}.faq__chevron[data-astro-cid-bppbuphv]{width:1.15em;height:1.15em;color:var(--color-text-secondary);flex-shrink:0;transition:transform .2s}.faq__item[data-astro-cid-bppbuphv][open] .faq__chevron[data-astro-cid-bppbuphv]{color:var(--color-accent);transform:rotate(180deg)}.faq__a[data-astro-cid-bppbuphv]{color:var(--color-text-secondary);margin:0;padding:0 1.35em 1.2em;font-size:1em;line-height:1.6}@media (width<=767px){.faq__q[data-astro-cid-bppbuphv]{gap:.75em;padding:1em 1.1em;font-size:1em}.faq__a[data-astro-cid-bppbuphv]{padding:0 1.1em 1em}}@media (width<=479px){.faq__a[data-astro-cid-bppbuphv]{font-size:.9375em}}
+body{background-color:var(--color-bg-dark)}.page{padding-top:9em}.prose{max-width:46em}.prose>h1{letter-spacing:-1.8px;background:var(--gradient-metal);color:#0000;-webkit-background-clip:text;background-clip:text;margin-top:.45em;padding-bottom:.05em;font-size:3.5em;font-weight:800;line-height:1.08}.prose .page-meta{color:var(--color-text-secondary);margin-top:1.25em;font-size:.875em;font-weight:500}.prose>p:first-of-type{margin-top:2em}.prose h2{border-top:1px solid color-mix(in srgb, var(--color-border) 55%, transparent);letter-spacing:-.4px;color:var(--color-text-primary);margin-top:2.4em;padding-top:1.6em;font-size:1.5em;font-weight:700;line-height:1.25}.prose h3{color:var(--color-text-primary);margin-top:1.8em;font-size:1.0625em;font-weight:600}.prose p,.prose li{color:var(--color-text-secondary);font-size:1em;line-height:1.7}.prose p+p,.prose ul+p,.prose p+ul,.prose h2+ul,.prose h3+ul,.prose h2+p{margin-top:.9em}.prose ul{flex-direction:column;gap:.45em;padding-left:1.25em;display:flex}.prose li::marker{color:var(--color-accent)}.prose strong{color:var(--color-text-primary);font-weight:600}.prose a:not(.button){color:var(--color-accent);font-weight:500;text-decoration:none}.prose a:not(.button):hover{color:var(--color-text-primary)}.prose table{border-collapse:collapse;width:100%;margin-top:1.25em;font-size:.9375em}.prose th,.prose td{text-align:left;vertical-align:top;border:1px solid var(--color-border);padding:.7em .9em;line-height:1.55}.prose th{color:var(--color-text-primary);background:color-mix(in srgb, var(--color-surface) 75%, transparent);font-weight:600}.prose td{color:var(--color-text-secondary)}.page-end{padding-bottom:6em}@media (width<=991px){.page{padding-top:7.5em}.prose>h1{font-size:3.2em}}@media (width<=767px){.page{padding-top:6.5em}.prose>h1{letter-spacing:-1.4px;font-size:2.25em}.prose h2{font-size:1.3125em}}@media (width<=479px){.page{padding-top:5.5em}.prose>h1{font-size:1.9375em}.prose table{font-size:.875em}.prose th,.prose td{padding:.55em .65em}}
+</style><link rel="stylesheet" href="/_astro/BlogPost.DNNmqj8w.css"></head><body id="top"><header class="site-header" data-astro-cid-wpvy4v7s><nav class="site-header__pill" aria-label="主导航" data-astro-cid-wpvy4v7s><a class="site-header__brand" href="/zh/" aria-label="Peak Score 主页" data-astro-cid-wpvy4v7s><img class="site-header__logo" src="/assets/images/logo.webp" alt="" width="512" height="512" data-astro-cid-wpvy4v7s><span class="site-header__name" data-astro-cid-wpvy4v7s>Peak Score</span></a><ul class="site-header__links" id="site-menu" data-astro-cid-wpvy4v7s><li data-astro-cid-wpvy4v7s><a class="site-header__link" href="/zh/contact/" data-astro-cid-wpvy4v7s>联系我们</a></li><li data-astro-cid-wpvy4v7s><a class="site-header__link" href="/privacypolicy/" data-astro-cid-wpvy4v7s>隐私政策</a></li><li data-astro-cid-wpvy4v7s><a class="site-header__link" href="/termsofservice/" data-astro-cid-wpvy4v7s>服务条款</a></li><li data-astro-cid-wpvy4v7s><a class="site-header__link" href="/zh/blog/" data-astro-cid-wpvy4v7s>博客</a></li></ul><div class="site-header__actions" data-astro-cid-wpvy4v7s><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="菜单" data-astro-cid-wpvy4v7s><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" data-astro-cid-wpvy4v7s><path d="M5 8h14M5 16h14" data-astro-cid-wpvy4v7s></path></svg></button><div class="lang" data-astro-cid-wpvy4v7s><button class="lang__btn" type="button" aria-haspopup="true" aria-label="选择语言" data-astro-cid-wpvy4v7s><svg class="lang__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-wpvy4v7s><circle cx="12" cy="12" r="9" data-astro-cid-wpvy4v7s></circle><path d="M3 12h18M12 3a14.5 14.5 0 0 1 0 18M12 3a14.5 14.5 0 0 0 0 18" data-astro-cid-wpvy4v7s></path></svg><span class="lang__current" data-astro-cid-wpvy4v7s>ZH</span><svg class="lang__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-wpvy4v7s><path d="m6 9.5 6 6 6-6" data-astro-cid-wpvy4v7s></path></svg></button><ul class="lang__menu" role="menu" data-astro-cid-wpvy4v7s><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="en" data-astro-cid-wpvy4v7s>English</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/cs/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="cs" data-astro-cid-wpvy4v7s>Čeština</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/da/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="da" data-astro-cid-wpvy4v7s>Dansk</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/de/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="de" data-astro-cid-wpvy4v7s>Deutsch</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/el/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="el" data-astro-cid-wpvy4v7s>Ελληνικά</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/es/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="es" data-astro-cid-wpvy4v7s>Español</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/fi/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="fi" data-astro-cid-wpvy4v7s>Suomi</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/fr/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="fr" data-astro-cid-wpvy4v7s>Français</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/it/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="it" data-astro-cid-wpvy4v7s>Italiano</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/lt/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="lt" data-astro-cid-wpvy4v7s>Lietuvių</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/nl/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="nl" data-astro-cid-wpvy4v7s>Nederlands</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/no/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="no" data-astro-cid-wpvy4v7s>Norsk</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/pl/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="pl" data-astro-cid-wpvy4v7s>Polski</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/pt/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="pt" data-astro-cid-wpvy4v7s>Português</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/sv/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="sv" data-astro-cid-wpvy4v7s>Svenska</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/tr/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="tr" data-astro-cid-wpvy4v7s>Türkçe</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/ja/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="ja" data-astro-cid-wpvy4v7s>日本語</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/ko/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="ko" data-astro-cid-wpvy4v7s>한국어</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option lang__option--active" href="/zh/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="zh" aria-current="true" data-astro-cid-wpvy4v7s>简体中文</a></li><li role="none" data-astro-cid-wpvy4v7s><a class="lang__option" href="/zh-tw/blog/heart-rate-zone-calculator/" role="menuitem" hreflang="zh-tw" data-astro-cid-wpvy4v7s>繁體中文</a></li></ul></div><a href="https://apps.apple.com/app/id6749524670?pt=128022815&amp;ct=siteNav&amp;mt=8" class="button button--primary site-header__cta" target="_blank" rel="noopener noreferrer" data-astro-cid-ekguhzzh>下载</a></div></nav></header><script type="module">var e=()=>{let e=document.querySelector(`.site-header`),t=e?.querySelector(`.nav-toggle`),n=e?.querySelector(`.site-header__links`);t&&n&&(n.classList.remove(`is-open`),t.setAttribute(`aria-expanded`,`false`))};document.addEventListener(`click`,t=>{let n=document.querySelector(`.site-header`),r=n?.querySelector(`.nav-toggle`),i=n?.querySelector(`.site-header__links`);if(!n||!r||!i)return;let a=t.target;if(a instanceof Node){if(r.contains(a)){let e=!i.classList.contains(`is-open`);i.classList.toggle(`is-open`,e),r.setAttribute(`aria-expanded`,String(e))}else i.contains(a)?a instanceof Element&&a.closest(`a`)&&e():e()}}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e()});</script><main><article class="page post-page"><div class="container prose post"><p class="eyebrow"><a href="/zh/blog/">全部文章</a></p><h1>最大心率计算器：心率区间计算与年龄对照表</h1><p class="page-meta"><time datetime="2026-11-23T00:00:00.000Z">2026年11月23日</time></p><section class="hrz" data-hrz aria-labelledby="hrz-title" data-astro-cid-74d452m7><h2 id="hrz-title" class="hrz__title" data-astro-cid-74d452m7>心率区间计算器</h2><p class="hrz__lead" data-astro-cid-74d452m7>分两步：先估算你的最大心率，再选择如何把它分成五个区间。</p><form class="hrz__form" onsubmit="return false" data-astro-cid-74d452m7><fieldset class="hrz__step" data-astro-cid-74d452m7><legend data-astro-cid-74d452m7>1. 最大心率</legend><label class="hrz__field" data-astro-cid-74d452m7><span data-astro-cid-74d452m7>年龄</span><input name="age" type="number" inputmode="numeric" min="10" max="100" value="35" required data-astro-cid-74d452m7></label><label class="hrz__field" data-astro-cid-74d452m7><span data-astro-cid-74d452m7>公式</span><select name="formula" data-astro-cid-74d452m7><option value="tanaka" selected data-astro-cid-74d452m7>Tanaka：208 − 0.7 × 年龄</option><option value="fox" data-astro-cid-74d452m7>经典：220 − 年龄</option><option value="gulati" data-astro-cid-74d452m7>女性：206 − 0.88 × 年龄</option></select></label><label class="hrz__field hrz__field--wide" data-astro-cid-74d452m7><span data-astro-cid-74d452m7>实测最大心率（可选）</span><input name="max" type="number" inputmode="numeric" min="100" max="230" placeholder="185" data-astro-cid-74d452m7><small data-astro-cid-74d452m7>如果你知道，会代替公式。</small></label></fieldset><fieldset class="hrz__step" data-astro-cid-74d452m7><legend data-astro-cid-74d452m7>2. 区间计算方法</legend><div class="hrz__field hrz__field--wide" role="radiogroup" aria-label="区间依据" data-astro-cid-74d452m7><div class="hrz__switch" data-astro-cid-74d452m7><label data-astro-cid-74d452m7><input type="radio" name="method" value="max" checked data-astro-cid-74d452m7><span data-astro-cid-74d452m7>最大心率的百分比</span></label><label data-astro-cid-74d452m7><input type="radio" name="method" value="karvonen" data-astro-cid-74d452m7><span data-astro-cid-74d452m7>Karvonen（储备心率）</span></label></div></div><label class="hrz__field hrz__field--wide hrz__rest is-off" data-hrz-rest data-astro-cid-74d452m7><span data-astro-cid-74d452m7>静息心率</span><input name="resting" type="number" inputmode="numeric" min="30" max="120" value="60" disabled data-astro-cid-74d452m7><small data-astro-cid-74d452m7>用于 Karvonen 方法。早晨的数值或手表的 7 天平均值。</small></label></fieldset></form><div class="hrz__result" aria-live="polite" data-astro-cid-74d452m7><div class="hrz__summary" data-astro-cid-74d452m7><div class="hrz__max" data-astro-cid-74d452m7><span class="hrz__max-label" data-astro-cid-74d452m7>你的最大心率</span><span class="hrz__max-value" data-astro-cid-74d452m7><strong data-hrz-max data-astro-cid-74d452m7>184</strong><span data-astro-cid-74d452m7>次/分</span></span></div><p class="hrz__method" data-hrz-method data-max="区间：最大心率的百分比" data-karvonen="区间：Karvonen（储备心率）" data-astro-cid-74d452m7>区间：最大心率的百分比</p></div><ol class="hrz__zones" data-astro-cid-74d452m7><li class="hrz__zone hrz__zone--1" data-astro-cid-74d452m7><span class="hrz__zone-num" data-astro-cid-74d452m7>区间 1</span><span class="hrz__zone-name" data-astro-cid-74d452m7>恢复</span><span class="hrz__zone-range" data-hrz-zone="0" data-astro-cid-74d452m7>92–109 次/分</span><span class="hrz__zone-feel" data-astro-cid-74d452m7>非常轻松。热身、放松、轻松散步。</span></li><li class="hrz__zone hrz__zone--2" data-astro-cid-74d452m7><span class="hrz__zone-num" data-astro-cid-74d452m7>区间 2</span><span class="hrz__zone-name" data-astro-cid-74d452m7>耐力（区间 2）</span><span class="hrz__zone-range" data-hrz-zone="1" data-astro-cid-74d452m7>110–128 次/分</span><span class="hrz__zone-feel" data-astro-cid-74d452m7>轻松，可以说完整的句子。打好有氧基础。</span></li><li class="hrz__zone hrz__zone--3" data-astro-cid-74d452m7><span class="hrz__zone-num" data-astro-cid-74d452m7>区间 3</span><span class="hrz__zone-name" data-astro-cid-74d452m7>节奏</span><span class="hrz__zone-range" data-hrz-zone="2" data-astro-cid-74d452m7>129–146 次/分</span><span class="hrz__zone-feel" data-astro-cid-74d452m7>中等，说话开始变难。稳定的较长时间运动。</span></li><li class="hrz__zone hrz__zone--4" data-astro-cid-74d452m7><span class="hrz__zone-num" data-astro-cid-74d452m7>区间 4</span><span class="hrz__zone-name" data-astro-cid-74d452m7>乳酸阈</span><span class="hrz__zone-range" data-hrz-zone="3" data-astro-cid-74d452m7>147–165 次/分</span><span class="hrz__zone-feel" data-astro-cid-74d452m7>吃力，只能说几个字。提高你能维持的配速。</span></li><li class="hrz__zone hrz__zone--5" data-astro-cid-74d452m7><span class="hrz__zone-num" data-astro-cid-74d452m7>区间 5</span><span class="hrz__zone-name" data-astro-cid-74d452m7>极限</span><span class="hrz__zone-range" data-hrz-zone="4" data-astro-cid-74d452m7>166–184 次/分</span><span class="hrz__zone-feel" data-astro-cid-74d452m7>全力，只适合短间歇。</span></li></ol></div><p class="hrz__note" data-astro-cid-74d452m7>这是针对健康成年人的估算。公式对个人可能相差 10 次/分甚至更多。如果你有心脏疾病或正在服用影响心率的药物，请咨询医生哪些区间适合你。</p></section><script type="module">var e=[.5,.6,.7,.8,.9,1],t=(e,t)=>Math.round(t===`fox`?220-e:t===`gulati`?206-.88*e:208-.7*e);function n(t,n){let r=n&&n>0&&n<t?n:0,i=e=>Math.round(r+(t-r)*e);return e.slice(0,5).map((n,r)=>({low:i(n),high:r===4?t:i(e[r+1])-1}))}for(let e of document.querySelectorAll(`[data-hrz]`)){let r=e.querySelector(`form`),i=e=>r.elements.namedItem(e),a=e.querySelector(`[data-hrz-rest]`),o=e.querySelector(`[data-hrz-max]`),s=e.querySelector(`[data-hrz-method]`),c=e.querySelectorAll(`[data-hrz-zone]`),l=c[0]?.textContent?.trim().split(` `).pop()??`bpm`,u=e=>{let t=Number(i(e).value);return Number.isFinite(t)&&t>0?t:void 0},d=()=>{let e=r.elements.namedItem(`method`).value===`karvonen`;i(`resting`).disabled=!e,a.classList.toggle(`is-off`,!e);let d=u(`age`);if(!d||d<10||d>100)return;let f=u(`max`),p=f&&f>=100&&f<=230?f:t(d,r.elements.namedItem(`formula`).value),m=u(`resting`),h=e&&m!==void 0&&m>=30&&m<p-20;o.textContent=String(p),s.textContent=(h?s.dataset.karvonen:s.dataset.max)??``,n(p,h?m:void 0).forEach((e,t)=>{c[t].textContent=`${e.low}–${e.high} ${l}`})};r.addEventListener(`input`,d),r.addEventListener(`change`,d),d()}</script><p><strong>心率区间是从非常轻松到全力之间的五个心率范围。</strong>上面的计算器分两步完成。先根据年龄估算你的最大心率；如果你知道实测值，也可以直接使用。然后把这个数字分成五个区间：按最大心率的百分比，或者用同时考虑静息心率的 Karvonen 公式。下面会介绍两个步骤的原理、按年龄划分的心率区间表，以及如何在 Apple Watch 上使用心率区间。</p>
+<h2 id="第-1-步计算最大心率">第 1 步：计算最大心率</h2>
+<p>最大心率是你全力运动时心脏能达到的最高心率。它主要由年龄决定，而不是体能，并且会随年龄缓慢下降。计算器提供三种最常用的公式：</p>
+<table>
+<thead>
+<tr>
+<th>公式</th>
+<th>最大心率</th>
+<th>适合人群</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tanaka</td>
+<td>208 - 0.7 × 年龄</td>
+<td>各年龄段的健康成年人（默认）</td>
+</tr>
+<tr>
+<td>经典</td>
+<td>220 - 年龄</td>
+<td>快速估算，使用最广</td>
+</tr>
+<tr>
+<td>Gulati</td>
+<td>206 - 0.88 × 年龄</td>
+<td>35 岁及以上女性</td>
+</tr>
+</tbody>
+</table>
+<p>经典公式容易记，但会高估年轻人的最大心率、低估年长者的最大心率。Tanaka 团队基于 351 项研究、超过 18,000 人的数据得出公式，并且对男性和女性、经常运动和不常运动的人同样适用。Gulati 公式来自 5,400 多名女性的数据，得出的最大心率比经典公式低。</p>
+<p>即使是最好的公式，对个人也可能相差约 10 次/分。如果你的手表在一场艰苦的比赛或间歇训练中显示过明显更高的心率，就把这个数值作为实测最大心率填入。</p>
+<h2 id="第-2-步最大心率百分比还是-karvonen-公式">第 2 步：最大心率百分比还是 Karvonen 公式</h2>
+<p>知道最大心率后，有两种方法把它换算成区间。你可以在计算器中切换。</p>
+<table>
+<thead>
+<tr>
+<th>方法</th>
+<th>每个区间的计算</th>
+<th>需要</th>
+<th>适合人群</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>最大心率 %</td>
+<td>最大心率 × 强度</td>
+<td>年龄或实测最大心率</td>
+<td>快速上手</td>
+</tr>
+<tr>
+<td>Karvonen</td>
+<td>静息心率 + (最大心率 - 静息心率) × 强度</td>
+<td>年龄和静息心率</td>
+<td>有训练基础的人，更接近 Apple Watch</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最大心率百分比</strong>是简单的方法：例如区间 2 就是最大心率的 60% 到 70%。</p>
+<p><strong>Karvonen 公式</strong>使用储备心率，也就是静息心率和最大心率之间的差值。每个区间是这部分储备心率的一定比例，再加上静息心率。有训练基础的人静息心率通常更低，所以 Karvonen 区间更符合他们的体能。Apple Watch 计算区间时也同时使用最大心率和静息心率，因此用这个方法得到的结果更接近手表显示的数值。</p>
+<p>以一位 40 岁、最大心率 180 次/分、静息心率 55 次/分的人为例，两者的差别如下：</p>
+<ul>
+<li><strong>最大心率百分比：</strong>区间 2 从 180 × 60% = 108 开始，在 180 × 70% = 126 之前结束，也就是 <strong>108 到 125 次/分</strong></li>
+<li><strong>Karvonen：</strong>储备心率为 180 - 55 = 125 次。区间 2 从 55 + 125 × 60% = 130 开始，在 55 + 125 × 70% = 142.5 之前结束，也就是 <strong>130 到 142 次/分</strong></li>
+</ul>
+<h2 id="按年龄划分的心率区间表">按年龄划分的心率区间表</h2>
+<p>这张表使用简单的方法：按 Tanaka 公式计算的最大心率百分比，单位为每分钟心跳次数。Karvonen 区间取决于你的静息心率，请用上面的计算器计算。</p>
+<table>
+<thead>
+<tr>
+<th>年龄</th>
+<th>最大心率</th>
+<th>区间 1（50-60%）</th>
+<th>区间 2（60-70%）</th>
+<th>区间 3（70-80%）</th>
+<th>区间 4（80-90%）</th>
+<th>区间 5（90-100%）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20</td>
+<td>194</td>
+<td>97-115</td>
+<td>116-135</td>
+<td>136-154</td>
+<td>155-174</td>
+<td>175-194</td>
+</tr>
+<tr>
+<td>25</td>
+<td>191</td>
+<td>96-114</td>
+<td>115-133</td>
+<td>134-152</td>
+<td>153-171</td>
+<td>172-191</td>
+</tr>
+<tr>
+<td>30</td>
+<td>187</td>
+<td>94-111</td>
+<td>112-130</td>
+<td>131-149</td>
+<td>150-167</td>
+<td>168-187</td>
+</tr>
+<tr>
+<td>35</td>
+<td>184</td>
+<td>92-109</td>
+<td>110-128</td>
+<td>129-146</td>
+<td>147-165</td>
+<td>166-184</td>
+</tr>
+<tr>
+<td>40</td>
+<td>180</td>
+<td>90-107</td>
+<td>108-125</td>
+<td>126-143</td>
+<td>144-161</td>
+<td>162-180</td>
+</tr>
+<tr>
+<td>45</td>
+<td>177</td>
+<td>89-105</td>
+<td>106-123</td>
+<td>124-141</td>
+<td>142-158</td>
+<td>159-177</td>
+</tr>
+<tr>
+<td>50</td>
+<td>173</td>
+<td>87-103</td>
+<td>104-120</td>
+<td>121-137</td>
+<td>138-155</td>
+<td>156-173</td>
+</tr>
+<tr>
+<td>55</td>
+<td>170</td>
+<td>85-101</td>
+<td>102-118</td>
+<td>119-135</td>
+<td>136-152</td>
+<td>153-170</td>
+</tr>
+<tr>
+<td>60</td>
+<td>166</td>
+<td>83-99</td>
+<td>100-115</td>
+<td>116-132</td>
+<td>133-148</td>
+<td>149-166</td>
+</tr>
+<tr>
+<td>65</td>
+<td>163</td>
+<td>82-97</td>
+<td>98-113</td>
+<td>114-129</td>
+<td>130-146</td>
+<td>147-163</td>
+</tr>
+<tr>
+<td>70</td>
+<td>159</td>
+<td>80-94</td>
+<td>95-110</td>
+<td>111-126</td>
+<td>127-142</td>
+<td>143-159</td>
+</tr>
+</tbody>
+</table>
+<h2 id="每个心率区间的作用">每个心率区间的作用</h2>
+<ul>
+<li><strong>区间 1，恢复（50-60%）：</strong>非常轻松的强度，适合热身、放松和恢复日。</li>
+<li><strong>区间 2，耐力（60-70%）：</strong>轻松平稳，仍能说完整的句子。打好有氧基础，耐力训练的大部分都应该在这个区间完成。</li>
+<li><strong>区间 3，节奏（70-80%）：</strong>中等强度，呼吸加深，说话开始变难。</li>
+<li><strong>区间 4，乳酸阈（80-90%）：</strong>吃力，只能说几个字。提高你能长时间维持的配速。</li>
+<li><strong>区间 5，极限（90-100%）：</strong>全力输出，只能维持短间歇。</li>
+</ul>
+<h2 id="区间-2心率范围与训练量">区间 2：心率范围与训练量</h2>
+<p>区间 2 大约是最大心率的 60% 到 70%，如果使用 Karvonen，则是储备心率的同一范围。一个简单的判断方法是说话测试：在区间 2 你可以聊天，但不会想唱歌。</p>
+<p>针对耐力运动员的研究显示，最优秀的运动员大部分训练都在低强度下完成，通常约占训练课的 80%，高强度训练只占较小比例。对大多数人来说，这意味着多做轻松的区间 2 训练，少做间歇训练，但每次都要真正练到位。</p>
+<h2 id="燃脂心率">燃脂心率</h2>
+<p>在较低的区间，身体从脂肪获取能量的比例更高，所以区间 2 常被称为“燃脂区间”。但对减重来说，一周的总运动时间和总投入比精确的区间更重要。美国心脏协会（American Heart Association）建议中等强度运动约为最大心率的 50% 到 70%，高强度运动为 70% 到 85%。</p>
+<h2 id="如何在-apple-watch-上设置心率区间">如何在 Apple Watch 上设置心率区间</h2>
+<p>Apple Watch 会根据你的健康数据自动计算五个心率区间。为此，需要在“健康” App 中填写出生日期。</p>
+<ol>
+<li>要在训练时查看心率区间，在<strong>体能训练</strong> App 中开始一项有氧训练，例如户外跑步，然后旋转数码表冠到<strong>心率区间</strong>视图。</li>
+<li>要修改区间，在 Apple Watch 上打开<strong>设置</strong> App，前往<strong>体能训练</strong> &gt; <strong>心率区间</strong>，轻点<strong>手动</strong>，然后为区间 2、3 和 4 输入新的上下限。也可以在 iPhone 的 Watch App 中修改。</li>
+<li>要回顾一次训练，在 iPhone 上打开<strong>健身</strong> App，轻点这次体能训练，查看在每个区间停留的时间。</li>
+</ol>
+<p>如果想把计算器和手表对比，请在上方选择 Karvonen，并填入“健康” App 中的静息心率。</p>
+<p>Apple Watch 会显示你的心率区间，但不会告诉你它们在一周里累积成什么。<a href="/zh/">Peak Score</a> 会替你完成这件事：它从手表记录的每一次训练中追踪你在各心率区间的时间和每周训练负荷。每天早上，它把这些数据和你的睡眠与恢复结合起来，给出一个清晰的建议：休息、轻松或全力。这样你就知道今天适合练间歇，还是适合轻松的区间 2 训练。</p>
+<section class="post__faq"><h2>常见问题</h2><div class="faq__list" data-astro-cid-bppbuphv><details class="faq__item" data-astro-cid-bppbuphv><summary class="faq__q" data-astro-cid-bppbuphv><span class="faq__label" data-astro-cid-bppbuphv>“220 减年龄”的公式准确吗？</span><svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-bppbuphv><path d="m6 9.5 6 6 6-6" data-astro-cid-bppbuphv></path></svg></summary><p class="faq__a" data-astro-cid-bppbuphv>它只是一个粗略的参考。对年轻成年人，它往往高估最大心率；大约 40 岁以后则会低估。Tanaka 公式（208 减 0.7 × 年龄）更符合大样本人群，但任何公式对个人都可能相差 10 次/分甚至更多。实测的最大心率总是更准确。</p></details><details class="faq__item" data-astro-cid-bppbuphv><summary class="faq__q" data-astro-cid-bppbuphv><span class="faq__label" data-astro-cid-bppbuphv>我这个年龄的区间 2 是多少心率？</span><svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-bppbuphv><path d="m6 9.5 6 6 6-6" data-astro-cid-bppbuphv></path></svg></summary><p class="faq__a" data-astro-cid-bppbuphv>区间 2 大约是最大心率的 60% 到 70%。30 岁时约为 112 到 130 次/分，50 岁时约为 104 到 120 次/分。如果选择 Karvonen 方法并填入静息心率，区间 2 通常会略高一些，更适合有训练基础的人。</p></details><details class="faq__item" data-astro-cid-bppbuphv><summary class="faq__q" data-astro-cid-bppbuphv><span class="faq__label" data-astro-cid-bppbuphv>为什么 Apple Watch 显示的心率区间不同？</span><svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-bppbuphv><path d="m6 9.5 6 6 6-6" data-astro-cid-bppbuphv></path></svg></summary><p class="faq__a" data-astro-cid-bppbuphv>Apple Watch 会同时使用“健康” App 中的最大心率和静息心率，并自动更新。只用年龄计算的工具得到的区间会更低。在计算器中选择 Karvonen 并填入静息心率，结果会更接近手表显示的数值。</p></details><details class="faq__item" data-astro-cid-bppbuphv><summary class="faq__q" data-astro-cid-bppbuphv><span class="faq__label" data-astro-cid-bppbuphv>超过最大心率危险吗？</span><svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-bppbuphv><path d="m6 9.5 6 6 6-6" data-astro-cid-bppbuphv></path></svg></summary><p class="faq__a" data-astro-cid-bppbuphv>估算的最大心率并不是绝对上限。如果手表显示了更高的数值，很可能是公式低估了你真实的最大心率。如果高心率伴随胸痛、头晕、气短或心跳不规律，请停止运动并咨询医生。</p></details><details class="faq__item" data-astro-cid-bppbuphv><summary class="faq__q" data-astro-cid-bppbuphv><span class="faq__label" data-astro-cid-bppbuphv>女性的心率区间不同吗？</span><svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-astro-cid-bppbuphv><path d="m6 9.5 6 6 6-6" data-astro-cid-bppbuphv></path></svg></summary><p class="faq__a" data-astro-cid-bppbuphv>区间本身是相同的百分比。在一项针对 5,400 多名 35 岁及以上女性的研究中，最大心率用“206 减 0.88 × 年龄”预测得最好，结果低于“220 减年龄”。你可以在计算器中选择这个公式。</p></details></div><script type="module">document.querySelectorAll(`.faq__list`).forEach(e=>{let t=e.querySelectorAll(`.faq__item`);t.forEach(e=>{e.addEventListener(`toggle`,()=>{e.open&&t.forEach(t=>{t!==e&&(t.open=!1)})})})});</script></section><section class="post__sources"><h2>参考资料</h2><ul><li>Tanaka H, Monahan KD, Seals DR. Age-predicted maximal heart rate revisited. <em>Journal of the American College of Cardiology</em>, 2001. <a href="https://pubmed.ncbi.nlm.nih.gov/11153730/" rel="noopener" target="_blank">阅读研究</a></li><li>Gulati M, et al. Heart rate response to exercise stress testing in asymptomatic women: the St. James Women Take Heart Project. <em>Circulation</em>, 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20585008/" rel="noopener" target="_blank">阅读研究</a></li><li>Karvonen MJ, Kentala E, Mustala O. The effects of training on heart rate; a longitudinal study. <em>Annales Medicinae Experimentalis et Biologiae Fenniae</em>, 1957. <a href="https://pubmed.ncbi.nlm.nih.gov/13470504/" rel="noopener" target="_blank">阅读摘要</a></li><li>Seiler S. What is best practice for training intensity and duration distribution in endurance athletes? <em>International Journal of Sports Physiology and Performance</em>, 2010. <a href="https://pubmed.ncbi.nlm.nih.gov/20861519/" rel="noopener" target="_blank">阅读研究</a></li><li>American Heart Association. Target Heart Rates Chart. <a href="https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/target-heart-rates" rel="noopener" target="_blank">了解更多</a></li><li>Apple. 在 Apple Watch 上查看心率区间. <a href="https://support.apple.com/zh-cn/guide/watch/apd897dccddf/watchos" rel="noopener" target="_blank">Apple Support</a></li></ul></section><aside class="post__cta"><div class="post__cta-body"><p class="post__cta-title">训练就绪度 在 Apple Watch 上。</p><p class="post__cta-sub">每天由你的身体主导的一个训练决定，让你在不发生过度训练的情况下持续进步。</p><div class="post__cta-actions"><a href="https://apps.apple.com/app/id6749524670?pt=128022815&amp;ct=blog-heart-rate-zone-calculator&amp;mt=8" class="button button--appstore" target="_blank" rel="noopener noreferrer" data-astro-cid-ekguhzzh><svg class="button__apple" viewBox="0 0 384 512" aria-hidden="true" fill="currentColor" data-astro-cid-ekguhzzh><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" data-astro-cid-ekguhzzh></path></svg><span class="button__store" data-astro-cid-ekguhzzh><span class="button__store-line1" data-astro-cid-ekguhzzh>下载</span><span class="button__store-line2" data-astro-cid-ekguhzzh>App Store</span></span></a><a class="post__cta-link" href="/zh/">了解 Peak Score 如何运作<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div></div><img class="post__cta-watch" src="/assets/images/watch-readiness-push.webp" alt="" loading="lazy" decoding="async"></aside><nav class="post__related" aria-label="相关文章"><h2>相关文章</h2><ul><li><a href="/zh/blog/hrv-by-age/"><span>心率变异性(HRV)正常值：按年龄和性别的对照表</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></li></ul></nav><div class="page-end"></div></div></article></main><footer class="footer band-line" data-astro-cid-jo6i4kqk><div class="footer__inner container" data-astro-cid-jo6i4kqk><div class="footer__grid" data-astro-cid-jo6i4kqk><div class="footer__brandcol" data-astro-cid-jo6i4kqk><a class="footer__brand" href="/zh/" aria-label="Peak Score 主页" data-astro-cid-jo6i4kqk><img class="footer__logo" src="/assets/images/logo.webp" alt="" width="512" height="512" loading="lazy" data-astro-cid-jo6i4kqk><span class="footer__name" data-astro-cid-jo6i4kqk>Peak Score</span></a><p class="footer__disclaimer" data-astro-cid-jo6i4kqk>Peak Score 提供健身和教育信息，不是医疗设备。</p></div><nav class="footer__nav" aria-label="页脚导航" data-astro-cid-jo6i4kqk><ul class="footer__links" data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/zh/#features" data-astro-cid-jo6i4kqk>功能</a></li><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/zh/#watch" data-astro-cid-jo6i4kqk>恢复</a></li><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/zh/#faq" data-astro-cid-jo6i4kqk>FAQ</a></li><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/zh/contact/" data-astro-cid-jo6i4kqk>联系我们</a></li></ul><ul class="footer__links" data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/privacypolicy/" data-astro-cid-jo6i4kqk>隐私政策</a></li><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/termsofservice/" data-astro-cid-jo6i4kqk>服务条款</a></li><li data-astro-cid-jo6i4kqk><a class="footer__link" href="/zh/blog/" data-astro-cid-jo6i4kqk>博客</a></li></ul></nav><div class="footer__ctacol" data-astro-cid-jo6i4kqk><a href="https://apps.apple.com/app/id6749524670?pt=128022815&amp;ct=siteFooter&amp;mt=8" class="button button--appstore" target="_blank" rel="noopener noreferrer" data-astro-cid-ekguhzzh><svg class="button__apple" viewBox="0 0 384 512" aria-hidden="true" fill="currentColor" data-astro-cid-ekguhzzh><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z" data-astro-cid-ekguhzzh></path></svg><span class="button__store" data-astro-cid-ekguhzzh><span class="button__store-line1" data-astro-cid-ekguhzzh>下载</span><span class="button__store-line2" data-astro-cid-ekguhzzh>App Store</span></span></a></div></div><div class="footer__bottom" data-astro-cid-jo6i4kqk><p class="footer__copy" data-astro-cid-jo6i4kqk>© 2026 Jan Słaby</p></div></div></footer></body></html>
