@@ -1,0 +1,1 @@
+var e=[.5,.6,.7,.8,.9,1],t=(e,t)=>Math.round(t===`fox`?220-e:t===`gulati`?206-.88*e:208-.7*e);function n(t,n){let r=n&&n>0&&n<t?n:0,i=e=>Math.round(r+(t-r)*e);return e.slice(0,5).map((n,r)=>({low:i(n),high:r===4?t:i(e[r+1])-1}))}export{n,t};
